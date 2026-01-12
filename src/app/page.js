@@ -2,64 +2,88 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+   
+    <main>
+      <h1 className=" text-6xl text-red-500 text-shadow-red-500 text-shadow-lg text-center font-bold p-5 bg-red-950">Esto es un titulo</h1>
+      <p className="p-5 text-4xl">El titulo tiene las siguientes propiedades:</p>
+      <ul className="list-disc list-inside p-5 text-2xl">
+        <li>Color de texto: rojo intenso (text-red-500)</li>
+        <li>Sombra de texto: sombra roja grande (text-shadow-red-500, text-shadow-lg)</li>
+        <li>Fondo: rojo oscuro (bg-red-950)</li>
+        <li>Fuente: negrita y grande (font-bold, text-6xl)</li>
+      </ul>
+
+      <div className="flex justify-center items-center mt-10">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+          src='/what-fish-is-this-its-the-spinning-fish-gif-v0-witqxax6q5wc1.webp'
+          alt="Ejemplo de imagen"
+          width={600}
+          height={400}
+          className="rounded-lg shadow-lg"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+        <div>
+          <p className="p-5 text-2xl"> Este div tiene las siguientes propiedades:</p>
+        <ul className="list-disc list-inside p-5 text-2xl">
+          <li>Flexbox: centrado horizontal y vertical (flex, justify-center, items-center)</li>
+          <li>Margen superior (mt-10)</li>
+        </ul>
+        <p className="p-5 text-2xl"> La imagen tiene las siguientes propiedades:</p>
+        <ul className="list-disc list-inside p-5 text-2xl">
+          <li>Bordes redondeados (rounded-lg)</li>
+          <li>Sombra (shadow-lg)</li>
+        </ul>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </div>
+      <div className="m-10 p-5 border-4 border-amber-900 bg-amber-500 mt-10 rounded-lg hover:scale-105 hover:bg-blue-300 transition-all duration-300 text-white">
+        <p className="text-2xl "> Este div tiene las siguientes propiedades:</p>
+        <ul className="list-disc list-inside p-5 text-2xl">
+          <li>Borde: 4px sólido de color ámbar oscuro (border-4, border-amber-900)</li>
+          <li>Fondo: ámbar claro (bg-amber-500)</li>
+          <li>Margen: (m-10)</li>
+          <li>Bordes redondeados (rounded-lg)</li>
+          <li>Efecto hover: escala al 105% y cambia el fondo a azul (hover:scale-105, hover:bg-blue-300)</li>
+          <li>Transición suave para los efectos hover (transition-all, duration-300)</li>
+          <li>Color de texto: blanco (text-white)</li>
+        </ul>
+      </div>
+      <div className="p-5">
+        <p className="text-2xl"> Las listas tienen las siguientes propiedades:</p>
+      <ul className="list-decimal list-inside p-5 text-2xl">
+        <li>Estilo de lista: viñetas (list-disc)</li>
+        <li>Esta lista tiene (list-decimal) </li>
+        <li>Viñetas dentro del padding (list-inside)</li>
+        <li>Padding alrededor del texto (p-5)</li>
+      </ul>
+      </div>
+      <div className=" max-w-10/12 bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 mt-10 rounded-lg flex items-center justify-center text-white text-2xl font-bold p-5 mx-auto
+      hover:hue-rotate-720 hover:rotate-33 hover:scale-105 transition-all duration-5000">
+        <p> Este div tiene las siguientes propiedades:</p>
+        <ul className="list-disc list-inside p-5 text-2xl">
+          <li>Ancho máximo: 10/12 del contenedor padre (max-w-10/12)</li>
+          <li>Fondo: degradado de púrpura a rojo (bg-gradient-to-r, from-purple-500, via-pink-500, to-red-500)</li>
+          <li>Margen superior (mt-10)</li>
+          <li>Bordes redondeados (rounded-lg)</li>
+          <li>Flexbox: centrado horizontal y vertical (flex, items-center, justify-center)</li>
+          <li>Color de texto: blanco (text-white)</li>
+          <li>Tamaño de texto: grande (text-2xl)</li>
+          <li>Fuente: negrita (font-bold)</li>
+          <li>Padding alrededor del texto (p-5)</li>
+          <li>Centrado horizontalmente (mx-auto)</li>
+
+         <h2> Efectos hover:</h2>
+          <li>Rotación de tono (hue-rotate-720)</li>
+          <li>Rotación (rotate-33)</li>
+          <li>Escala al 105% (scale-105)</li>
+          <li>Transición suave para los efectos hover (transition-all, duration-5000)</li>
+        </ul>
+      </div>
+
+      <footer className=" p-5 m-10 bg-gradient-to-r from-green-400 to-blue-500 text-white text-center rounded-lg flex justify-around items-center hover:hue-rotate-34287 transition-all duration-2000">
+        <img src="/pie.png" alt="Logo" className=" mb-4 w-32 h-32 -scale-x-100 hover:translate-x-100 hover:hue-rotate-1800 duration-10000" />
+        <img src="/image.png" alt="Logo" className=" mb-4 w-32 h-32 hover:hue-rotate-1800 duration-10000" />
+        <img src="/pie.png" alt="Logo" className=" mb-4 w-32 h-32" />
+      </footer>
+    </main>
+    
   );
 }
